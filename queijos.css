@@ -1,0 +1,221 @@
+/*Corpo do site*/
+
+body{
+    font-family: stoke, Lucida Bright, liberation;
+    background-color: #EEDDAA;
+    color:#4F4F4F ;
+    font-size: 16px;
+}
+
+header{
+    display: block;
+    margin-bottom: 1px;
+}
+
+
+nav{
+    display: block;
+    width: 20%;
+    float: left;
+}
+
+nav.ul{
+    color: #4F4F4F;
+    line-height: 230%;
+    margin-top: 40px;
+    list-style: disc;
+    
+}
+
+/**Section pag inicial**/
+
+section{
+    display: block;
+    width: 70%;
+    float: right;
+}
+
+a{
+    text-decoration: none;
+    color: #222222;
+}
+a.visited{
+    color: #767373;
+}
+
+#ender{
+    float: right;
+    text-align: right;
+    line-height: 140%;
+    font-size: 14px;
+    font-family: Karla, Verdana, Ubuntu;
+}
+
+#imglogo{
+    border-bottom: 4px solid #3366BB;
+    margin-bottom: 6px;
+    padding-bottom: 15px;
+}
+
+#apres{
+    text-align: center;
+    font-size: 16px;
+}
+
+/**Section da pag. de Harmonização**/
+
+#titulo{
+    text-align: center;
+    font-size: 14px;
+}
+dt{
+    text-decoration: underline;
+}
+#listaQueijo{
+    height: 440px;
+    color: #222222;
+    background-color: #FFFFBB;
+    padding: 10px;
+    border: 2px solid #3366BB;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    margin-left: 25%;
+    margin-right:25%;
+    font-size: 14px;
+}
+
+/**Section da Tabela de Queijos**/
+
+#tabQueijjos{
+    text-align: center;
+    border-collapse: collapse;
+    margin-bottom: 6px;
+    font-size: 15px;
+    background-color: #FFFFBB;
+    color: #222222;
+    font-family: Karla, Verdana, Ubuntu;
+
+}
+th{
+    border: 2px solid #000000;
+    padding: 6px 12px 6px 12px;
+}
+td{
+    border: 2px solid #000000;
+    padding: 6px 12px 6px 12px;
+}
+#linTH{
+    color: #4F4F4F;
+    background-color: #DEB887;
+    vertical-align: middle;
+    text-align: center;
+
+}
+#rowTH{
+    color: #222222;
+    background-color: #FFE4C4;
+    text-align: left;
+}
+#preco{
+    color: #CC0000;
+}
+#imgQueijo{
+    height: 44px;
+    width: 60px;
+}
+
+
+/***************************************
+* Estilo Formulários
+*/
+.divCompras {
+    color: #2255AA;
+    border: 2px solid #000000;
+    margin: 20px auto;
+    padding: 6px 6px 15px 6px;
+    background-color: #FFFFBB;
+    font-size: 12px;
+    width: 550px;
+    }
+    /*** Elementos do Formulário ***/
+    .listaCompras {
+    float: right;
+    width: 210px;
+    height: 160px;
+    margin-top: 2px;
+    margin-left: 10px;
+    }
+    .colLabSelProd {
+    width: 230px;
+    height: 40px;
+    float: left;
+    }
+    
+    .colSelProd {
+    width: 160px;
+    float: right;
+    }
+    .linhaProdSel {
+    float: left;
+    width: 220px;
+    margin-bottom: 6px;
+    }
+    .elemEsq {
+    float: left;
+    display:block;
+    }
+    .elemDir {
+    float: right;
+    display:block;
+    }
+    .botoes {
+    text-align: right;
+    margin: 20px 10px 0px 10px;
+    }
+    /*** Fieldsets ***/
+    .fsEsq {
+    float: left;
+    display: inline;
+    margin: 0px 0px 0px 0px;
+    }
+    .fsDir {
+    float: right;
+    display: inline;
+    margin: 0px 0px 0px 0px;
+    }
+    /*** Tamanho de Input ***/
+    .inpGrande { width: 380px; }
+    .inpMedio { width: 80px; }
+    .inpNCC { width: 130px; }
+    .inpTelef { width: 90px; }
+    .inpEnder { width: 180px; height: 50px; }
+    .numDD { width:30px; }
+    .numQD { width:50px; }
+    
+    /***************************************
+    * Estilo Elementos do Formulário
+    */
+    .divLinha {
+    width: 500px;
+    margin-bottom: 6px;
+    }
+    .colLabCrd {
+    width: 260px;
+    height: 40px;
+    float: left;
+    }
+    .colPri {
+    float: left;
+    width: 90px;
+    display: block;
+    }
+    .colPriCompras {
+    float: left;
+    width: 86px;
+    display: block;
+    }
+    .colPriPag {
+    float: left;
+    width: 250px;
+    display: block;
+    }
